@@ -1,4 +1,4 @@
-const CONFIG={FACEBOOK_PAGE:"https://www.facebook.com/profile.php?id=61595488476131",WHATSAPP_NUMBER:"27780357186",EMAIL:"zoox19966@gmail.com",BACKEND_URL:"/api/quote"};
+const CONFIG={FACEBOOK_PAGE:"https://www.facebook.com/profile.php?id=61595488476131",WHATSAPP_NUMBER:"27730896475",EMAIL:"zoox19966@gmail.com",BACKEND_URL:"/api/quote"};
 let selectedService=null;
 const waModal=document.getElementById('waModal'),waFloatBtn=document.getElementById('waFloatBtn'),waDetails=document.getElementById('waDetails'),waSend=document.getElementById('waSend');
 function closeWa(){if(!waModal)return;waModal.style.display='none';selectedService=null;if(waDetails)waDetails.value="";document.querySelectorAll('.wa-chip').forEach(b=>b.classList.remove('active'));if(waSend){waSend.style.opacity='.5';waSend.style.pointerEvents='none';}}
